@@ -700,3 +700,10 @@ footer{
 }
 .post-meta .cat{color:var(--accent-soft);font-weight:600}
 .post-meta .sep{width:3px;height:3px;border-radius:50%;background:var(--faint)}
+
+/* Optional floating controls are hidden by default. Add the indicated class to <body> to enable one. */
+#floatingDownload,
+#gameButton { display: none !important; }
+body.show-floating-download #floatingDownload { display: flex !important; }
+body.show-play-game #gameButton { display: block !important; }
+a[aria-disabled="true"] { pointer-events: none; opacity: .6; cursor: not-allowed; }
